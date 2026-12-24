@@ -1,0 +1,5 @@
+# Exact versions the package was tested with (pip install efinix-docs-mcp -c constraints-tested.txt for a known-good set).
+mcp==2.3.0
+numpy==2.5.4
+onnxruntime==1.31.1
+fastembed==0.9.1
